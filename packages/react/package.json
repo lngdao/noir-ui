@@ -1,0 +1,16 @@
+{
+  "name": "@noir-ui/react",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dependencies": {
+    "@noir-ui/css": "*",
+    "@noir-ui/tokens": "*"
+  }
+}

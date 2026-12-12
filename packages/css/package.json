@@ -1,0 +1,13 @@
+{
+  "name": "@noir-ui/css",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./reset.css": "./reset.css",
+    "./components.css": "./components.css"
+  },
+  "files": [
+    "reset.css",
+    "components.css"
+  ]
+}

@@ -1,0 +1,41 @@
+/* @noir-ui/css — Clean opt-in base reset & typography defaults */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--noir-bg-canvas);
+  color: var(--noir-text);
+  font-family: var(--noir-font-sans);
+  font-size: 13.5px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.n-mono,
+.n-num {
+  font-family: var(--noir-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.n-tabular {
+  font-variant-numeric: tabular-nums;
+}

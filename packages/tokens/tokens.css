@@ -1,0 +1,288 @@
+/*
+ * @noir-ui/tokens — Framework-agnostic Semantic Design Tokens
+ *
+ * Independent customization axes:
+ *   1. City Preset:  data-noir-theme="paris" | "kyoto" | "zurich" | "tokyo" | "vienna" | "oslo"
+ *   2. Shape Radius: data-noir-radius="refined" | "soft" | "sharp"
+ *   3. Density:      data-noir-density="comfortable" | "compact"
+ */
+
+/* 01. PARIS — Velvet Midnight (Default Chiaroscuro Monochrome) */
+:root,
+[data-noir-theme='paris'] {
+  color-scheme: dark;
+
+  --noir-bg-canvas: #050506;
+  --noir-bg-sidebar: #070709;
+  --noir-bg-surface: #0b0b0e;
+  --noir-bg-elevated: #121216;
+  --noir-bg-inset: #09090b;
+  --noir-bg-hover: rgba(255, 255, 255, 0.045);
+  --noir-bg-active: rgba(255, 255, 255, 0.088);
+
+  --noir-border-subtle: rgba(255, 255, 255, 0.068);
+  --noir-border: rgba(255, 255, 255, 0.125);
+  --noir-border-strong: rgba(255, 255, 255, 0.24);
+  --noir-specular: inset 0 1px 0 rgba(255, 255, 255, 0.085);
+  --noir-specular-accent: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+
+  --noir-text: #f3f3f1;
+  --noir-text-secondary: #bcbcc2;
+  --noir-text-muted: #76767f;
+  --noir-text-faint: #46464e;
+
+  --noir-accent: #f2f2ef;
+  --noir-accent-fg: #08080a;
+  --noir-accent-soft: rgba(242, 242, 239, 0.09);
+  --noir-accent-border: rgba(242, 242, 239, 0.26);
+
+  --noir-success: #4ade80;
+  --noir-success-soft: rgba(74, 222, 128, 0.11);
+  --noir-danger: #ef5350;
+  --noir-danger-fg: #fff5f5;
+  --noir-danger-soft: rgba(239, 83, 80, 0.11);
+  --noir-danger-border: rgba(239, 83, 80, 0.42);
+  --noir-warn: #f0b44c;
+  --noir-warn-soft: rgba(240, 180, 76, 0.12);
+  --noir-info: #78b7fa;
+  --noir-info-soft: rgba(120, 183, 250, 0.11);
+
+  --noir-font-sans: 'Geist', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --noir-font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --noir-font-serif: 'Instrument Serif', 'Newsreader', Georgia, serif;
+  --noir-font-display: var(--noir-font-sans);
+
+  --noir-radius-xs: 4px;
+  --noir-radius-sm: 6px;
+  --noir-radius-control: 7px;
+  --noir-radius-md: 9px;
+  --noir-radius-panel: 12px;
+  --noir-radius-dialog: 16px;
+  --noir-radius-pill: 999px;
+
+  --noir-h-xs: 24px;
+  --noir-h-sm: 29px;
+  --noir-h-md: 34px;
+  --noir-h-lg: 40px;
+  --noir-pad-panel: 18px;
+  --noir-gap: 12px;
+
+  --noir-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --noir-shadow-floating: 0 18px 44px rgba(0, 0, 0, 0.72), 0 0 0 1px var(--noir-border);
+  --noir-shadow-dialog: 0 28px 72px rgba(0, 0, 0, 0.84), 0 0 0 1px var(--noir-border-strong);
+  --noir-focus-ring: 0 0 0 2px var(--noir-bg-canvas), 0 0 0 3.5px var(--noir-accent);
+  --noir-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --noir-dur-fast: 120ms;
+  --noir-dur-base: 190ms;
+}
+
+/* 02. KYOTO — Warm Cedar & Matcha Lime */
+[data-noir-theme='kyoto'] {
+  color-scheme: dark;
+
+  --noir-bg-canvas: #0e0d0b;
+  --noir-bg-sidebar: #11100e;
+  --noir-bg-surface: #161512;
+  --noir-bg-elevated: #1f1d19;
+  --noir-bg-inset: #0b0a09;
+  --noir-bg-hover: rgba(238, 232, 218, 0.055);
+  --noir-bg-active: rgba(238, 232, 218, 0.095);
+
+  --noir-border-subtle: rgba(238, 232, 218, 0.075);
+  --noir-border: rgba(238, 232, 218, 0.135);
+  --noir-border-strong: rgba(238, 232, 218, 0.25);
+  --noir-specular: inset 0 1px 0 rgba(238, 232, 218, 0.08);
+  --noir-specular-accent: inset 0 1px 0 rgba(255, 255, 255, 0.32);
+
+  --noir-text: #eee8da;
+  --noir-text-secondary: #c9c0b0;
+  --noir-text-muted: #8f877b;
+  --noir-text-faint: #5e584f;
+
+  --noir-accent: #c5ef53;
+  --noir-accent-fg: #121706;
+  --noir-accent-soft: rgba(197, 239, 83, 0.11);
+  --noir-accent-border: rgba(197, 239, 83, 0.34);
+
+  --noir-danger: #e26d5a;
+  --noir-danger-soft: rgba(226, 109, 90, 0.12);
+  --noir-danger-border: rgba(226, 109, 90, 0.4);
+}
+
+/* 03. ZURICH — Swiss Carbon & Precision Emerald */
+[data-noir-theme='zurich'] {
+  color-scheme: dark;
+
+  --noir-bg-canvas: #08090c;
+  --noir-bg-sidebar: #0b0d11;
+  --noir-bg-surface: #101218;
+  --noir-bg-elevated: #171a22;
+  --noir-bg-inset: #07080b;
+  --noir-bg-hover: rgba(255, 255, 255, 0.048);
+  --noir-bg-active: rgba(255, 255, 255, 0.088);
+
+  --noir-border-subtle: rgba(255, 255, 255, 0.068);
+  --noir-border: rgba(255, 255, 255, 0.12);
+  --noir-border-strong: rgba(255, 255, 255, 0.23);
+
+  --noir-text: #f1f3f7;
+  --noir-text-secondary: #c5cbd8;
+  --noir-text-muted: #7f8797;
+  --noir-text-faint: #4d5464;
+
+  --noir-accent: #3fe268;
+  --noir-accent-fg: #041308;
+  --noir-accent-soft: rgba(63, 226, 104, 0.11);
+  --noir-accent-border: rgba(63, 226, 104, 0.35);
+
+  --noir-success: #3fe268;
+  --noir-success-soft: rgba(63, 226, 104, 0.11);
+  --noir-danger: #f05a5a;
+  --noir-danger-soft: rgba(240, 90, 90, 0.12);
+  --noir-danger-border: rgba(240, 90, 90, 0.42);
+}
+
+/* 04. TOKYO — Midnight Rain & Cyan Neon Fog */
+[data-noir-theme='tokyo'] {
+  color-scheme: dark;
+
+  --noir-bg-canvas: #06080e;
+  --noir-bg-sidebar: #090c14;
+  --noir-bg-surface: #0e121e;
+  --noir-bg-elevated: #151b2b;
+  --noir-bg-inset: #05070c;
+  --noir-bg-hover: rgba(186, 214, 255, 0.055);
+  --noir-bg-active: rgba(186, 214, 255, 0.095);
+
+  --noir-border-subtle: rgba(186, 214, 255, 0.075);
+  --noir-border: rgba(186, 214, 255, 0.135);
+  --noir-border-strong: rgba(186, 214, 255, 0.26);
+
+  --noir-text: #edf2ff;
+  --noir-text-secondary: #bcc8e3;
+  --noir-text-muted: #7a88a8;
+  --noir-text-faint: #4a5570;
+
+  --noir-accent: #56c2ff;
+  --noir-accent-fg: #04121c;
+  --noir-accent-soft: rgba(86, 194, 255, 0.12);
+  --noir-accent-border: rgba(86, 194, 255, 0.36);
+}
+
+/* 05. VIENNA — Espresso Shadow & Brushed Brass */
+[data-noir-theme='vienna'] {
+  color-scheme: dark;
+
+  --noir-bg-canvas: #0b0908;
+  --noir-bg-sidebar: #0f0c0a;
+  --noir-bg-surface: #15110e;
+  --noir-bg-elevated: #1e1814;
+  --noir-bg-inset: #090706;
+  --noir-bg-hover: rgba(245, 228, 204, 0.055);
+  --noir-bg-active: rgba(245, 228, 204, 0.095);
+
+  --noir-border-subtle: rgba(245, 228, 204, 0.075);
+  --noir-border: rgba(245, 228, 204, 0.135);
+  --noir-border-strong: rgba(245, 228, 204, 0.25);
+
+  --noir-text: #f4eadc;
+  --noir-text-secondary: #cfc0ad;
+  --noir-text-muted: #938270;
+  --noir-text-faint: #615447;
+
+  --noir-accent: #e5b55c;
+  --noir-accent-fg: #181004;
+  --noir-accent-soft: rgba(229, 181, 92, 0.12);
+  --noir-accent-border: rgba(229, 181, 92, 0.38);
+}
+
+/* 06. OSLO — Nordic Gallery Daylight (Light) */
+[data-noir-theme='oslo'] {
+  color-scheme: light;
+
+  --noir-bg-canvas: #f7f6f2;
+  --noir-bg-sidebar: #f1f0eb;
+  --noir-bg-surface: #ffffff;
+  --noir-bg-elevated: #ffffff;
+  --noir-bg-inset: #f2f1ec;
+  --noir-bg-hover: rgba(18, 18, 16, 0.045);
+  --noir-bg-active: rgba(18, 18, 16, 0.085);
+
+  --noir-border-subtle: rgba(18, 18, 16, 0.08);
+  --noir-border: rgba(18, 18, 16, 0.14);
+  --noir-border-strong: rgba(18, 18, 16, 0.28);
+  --noir-specular: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --noir-specular-accent: inset 0 1px 0 rgba(255, 255, 255, 0.16);
+
+  --noir-text: #141412;
+  --noir-text-secondary: #3e3e3a;
+  --noir-text-muted: #6c6c65;
+  --noir-text-faint: #9c9c93;
+
+  --noir-accent: #141412;
+  --noir-accent-fg: #f7f6f2;
+  --noir-accent-soft: rgba(20, 20, 18, 0.075);
+  --noir-accent-border: rgba(20, 20, 18, 0.26);
+
+  --noir-success: #15803d;
+  --noir-success-soft: rgba(21, 128, 61, 0.1);
+  --noir-danger: #c23b2b;
+  --noir-danger-fg: #ffffff;
+  --noir-danger-soft: rgba(194, 59, 43, 0.09);
+  --noir-danger-border: rgba(194, 59, 43, 0.35);
+  --noir-warn: #b4690e;
+  --noir-warn-soft: rgba(180, 105, 14, 0.1);
+  --noir-info: #1d6fa5;
+  --noir-info-soft: rgba(29, 111, 165, 0.1);
+
+  --noir-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.06);
+  --noir-shadow-floating: 0 14px 34px rgba(0, 0, 0, 0.11), 0 0 0 1px var(--noir-border);
+  --noir-shadow-dialog: 0 24px 64px rgba(0, 0, 0, 0.16), 0 0 0 1px var(--noir-border);
+}
+
+/* Radius profiles */
+[data-noir-radius='soft'] {
+  --noir-radius-xs: 6px;
+  --noir-radius-sm: 8px;
+  --noir-radius-control: 10px;
+  --noir-radius-md: 12px;
+  --noir-radius-panel: 16px;
+  --noir-radius-dialog: 20px;
+}
+
+[data-noir-radius='refined'] {
+  --noir-radius-xs: 4px;
+  --noir-radius-sm: 6px;
+  --noir-radius-control: 7px;
+  --noir-radius-md: 9px;
+  --noir-radius-panel: 12px;
+  --noir-radius-dialog: 16px;
+}
+
+[data-noir-radius='sharp'] {
+  --noir-radius-xs: 2px;
+  --noir-radius-sm: 2px;
+  --noir-radius-control: 3px;
+  --noir-radius-md: 4px;
+  --noir-radius-panel: 6px;
+  --noir-radius-dialog: 8px;
+}
+
+/* Density modes */
+[data-noir-density='compact'] {
+  --noir-h-xs: 22px;
+  --noir-h-sm: 26px;
+  --noir-h-md: 30px;
+  --noir-h-lg: 36px;
+  --noir-pad-panel: 14px;
+  --noir-gap: 8px;
+}
+
+[data-noir-density='comfortable'] {
+  --noir-h-xs: 24px;
+  --noir-h-sm: 29px;
+  --noir-h-md: 34px;
+  --noir-h-lg: 40px;
+  --noir-pad-panel: 18px;
+  --noir-gap: 12px;
+}

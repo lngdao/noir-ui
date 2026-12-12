@@ -1,0 +1,38 @@
+/*
+ * Tailwind CSS v4 bridge for @noir-ui/tokens
+ * Usage in React/Tailwind apps (e.g. NoirStash):
+ *   @import "tailwindcss";
+ *   @import "@noir-ui/tokens/tokens.css";
+ *   @import "@noir-ui/tokens/tailwind.css";
+ */
+@theme inline {
+  --color-canvas: var(--noir-bg-canvas);
+  --color-sidebar: var(--noir-bg-sidebar);
+  --color-surface: var(--noir-bg-surface);
+  --color-elevated: var(--noir-bg-elevated);
+  --color-inset: var(--noir-bg-inset);
+
+  --color-line-subtle: var(--noir-border-subtle);
+  --color-line: var(--noir-border);
+  --color-line-strong: var(--noir-border-strong);
+
+  --color-fg: var(--noir-text);
+  --color-fg-secondary: var(--noir-text-secondary);
+  --color-fg-muted: var(--noir-text-muted);
+  --color-fg-faint: var(--noir-text-faint);
+
+  --color-accent: var(--noir-accent);
+  --color-accent-fg: var(--noir-accent-fg);
+  --color-success: var(--noir-success);
+  --color-danger: var(--noir-danger);
+  --color-warn: var(--noir-warn);
+  --color-info: var(--noir-info);
+
+  --font-sans: var(--noir-font-sans);
+  --font-mono: var(--noir-font-mono);
+  --font-display: var(--noir-font-display);
+
+  --radius-control: var(--noir-radius-control);
+  --radius-panel: var(--noir-radius-panel);
+  --radius-dialog: var(--noir-radius-dialog);
+}

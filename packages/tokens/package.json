@@ -1,0 +1,15 @@
+{
+  "name": "@noir-ui/tokens",
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./tokens.css",
+    "./tailwind.css": "./tailwind.css",
+    "./tokens.json": "./tokens.json"
+  },
+  "files": [
+    "tokens.css",
+    "tailwind.css",
+    "tokens.json"
+  ]
+}
