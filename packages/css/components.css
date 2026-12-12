@@ -31,6 +31,21 @@
     opacity var(--noir-dur-fast) var(--noir-ease);
 }
 
+.n-btn > svg,
+.n-sidebar-item > svg,
+.n-menu-item > svg,
+.n-tab > svg,
+.n-collapsible-trigger > svg {
+  display: block;
+  flex-shrink: 0;
+}
+
+.n-btn > span {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
 .n-btn:focus-visible {
   outline: none;
   box-shadow: var(--noir-focus-ring);
@@ -399,7 +414,7 @@
 .n-popover,
 .n-menu {
   position: absolute;
-  z-index: 80;
+  z-index: 400;
   min-width: 184px;
   background: var(--noir-bg-elevated);
   border: 1px solid var(--noir-border);
@@ -458,29 +473,40 @@
 .n-tooltip-wrap {
   position: relative;
   display: inline-flex;
+  align-items: center;
 }
 
 .n-tooltip {
-  position: absolute;
-  bottom: calc(100% + 7px);
-  left: 50%;
-  transform: translateX(-50%) translateY(3px);
-  z-index: 90;
+  position: fixed;
+  z-index: 9999;
   pointer-events: none;
-  opacity: 0;
   white-space: nowrap;
   padding: 5px 9px;
   border-radius: var(--noir-radius-sm);
   background: var(--noir-bg-elevated);
-  border: 1px solid var(--noir-border);
+  border: 1px solid var(--noir-border-strong);
   box-shadow: var(--noir-shadow-floating);
   color: var(--noir-text);
+  font-family: var(--noir-font-sans);
   font-size: 11.5px;
-  transition: opacity 130ms var(--noir-ease), transform 130ms var(--noir-ease);
+  font-weight: 500;
+  line-height: 1.25;
+  animation: noirFadeIn 110ms var(--noir-ease);
 }
 
-.n-tooltip-wrap:hover .n-tooltip,
-.n-tooltip-wrap:focus-within .n-tooltip {
+/* Fallback CSS-only hover positioning for React/plain-HTML static tooltips */
+.n-tooltip[data-static='true'] {
+  position: absolute;
+  bottom: calc(100% + 7px);
+  left: 50%;
+  transform: translateX(-50%) translateY(3px);
+  opacity: 0;
+  animation: none;
+  transition: opacity 120ms var(--noir-ease), transform 120ms var(--noir-ease);
+}
+
+.n-tooltip-wrap:hover .n-tooltip[data-static='true'],
+.n-tooltip-wrap:focus-within .n-tooltip[data-static='true'] {
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
@@ -950,7 +976,7 @@
   position: absolute;
   top: calc(100% + 6px);
   left: 0;
-  z-index: 85;
+  z-index: 420;
   width: 266px;
   padding: 12px;
   border-radius: var(--noir-radius-md);
@@ -1242,9 +1268,9 @@
   border-radius: var(--noir-radius-sm);
   background: transparent;
   color: var(--noir-text-secondary);
-  font-size: 12px;
-  font-weight: 550;
-  letter-spacing: 0.01em;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.006em;
   cursor: pointer;
   text-align: left;
   transition: background var(--noir-dur-fast) var(--noir-ease), color var(--noir-dur-fast) var(--noir-ease);
@@ -1337,7 +1363,7 @@
 .n-dialog-backdrop {
   position: fixed;
   inset: 0;
-  z-index: 100;
+  z-index: 500;
   display: grid;
   place-items: center;
   padding: 16px;
@@ -1436,7 +1462,7 @@
   position: fixed;
   right: 16px;
   bottom: 16px;
-  z-index: 120;
+  z-index: 600;
   display: flex;
   flex-direction: column;
   gap: 8px;

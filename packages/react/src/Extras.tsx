@@ -70,7 +70,7 @@ export function Tooltip({ text, children, className = '' }: { text: string; chil
   return (
     <span className={`n-tooltip-wrap ${className}`.trim()}>
       {children}
-      <span className="n-tooltip" role="tooltip">{text}</span>
+      <span className="n-tooltip" data-static="true" role="tooltip">{text}</span>
     </span>
   );
 }
