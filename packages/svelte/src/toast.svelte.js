@@ -1,24 +1,16 @@
-export type NoirToastTone = 'neutral' | 'success' | 'danger';
-
-export type NoirToastItem = {
-  id: number;
-  message: string;
-  tone: NoirToastTone;
-};
-
 let nextId = 1;
 
 class NoirToastStore {
-  items = $state<NoirToastItem[]>([]);
+  items = $state([]);
 
-  show(message: string, tone: NoirToastTone = 'neutral', durationMs = 2800) {
+  show(message, tone = 'neutral', durationMs = 2800) {
     const id = nextId++;
     this.items = [...this.items, { id, message, tone }];
     setTimeout(() => this.dismiss(id), durationMs);
     return id;
   }
 
-  dismiss(id: number) {
+  dismiss(id) {
     this.items = this.items.filter(t => t.id !== id);
   }
 }

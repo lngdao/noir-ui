@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { noirToasts } from './toast.svelte';
+  import { noirToasts } from './toast.svelte.js';
 </script>
 
 {#if noirToasts.items.length > 0}

@@ -26,7 +26,7 @@ export { default as Kbd } from './Kbd.svelte';
 export { default as EmptyState } from './EmptyState.svelte';
 export { default as Skeleton } from './Skeleton.svelte';
 export { default as ToastHost } from './ToastHost.svelte';
-export { noirToasts, type NoirToastItem, type NoirToastTone } from './toast.svelte';
+export { noirToasts, type NoirToastItem, type NoirToastTone } from './toast.svelte.js';
 export type { SelectOption } from './Select.svelte';
 export type { DropdownItem } from './Dropdown.svelte';
 export type { TabItem } from './Tabs.svelte';

@@ -1,6 +1,6 @@
 {
   "name": "@lngdao/noir-ui",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Framework-agnostic Noir design system & UI primitives for Svelte 5, React 19, and pure CSS.",
   "type": "module",
   "license": "MIT",
@@ -44,7 +44,7 @@
   },
   "scripts": {
     "dev": "npm --workspace playground run dev",
-    "build": "npm --workspace playground run build",
+    "build": "npm --workspace playground run build && node -e \"const fs=require('fs');fs.rmSync('dist',{recursive:true,force:true});fs.cpSync('playground/dist','dist',{recursive:true})\"",
     "check": "npm --workspace playground run check"
   }
 }

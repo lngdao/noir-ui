@@ -8,10 +8,6 @@ const packagesDir = path.resolve(rootDir, '../packages');
 
 export default defineConfig({
   plugins: [svelte()],
-  build: {
-    outDir: path.resolve(rootDir, '../dist'),
-    emptyOutDir: true
-  },
   resolve: {
     alias: {
       '@noir-ui/tokens': path.join(packagesDir, 'tokens'),
