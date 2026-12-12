@@ -1299,6 +1299,7 @@
 
 .n-collapsible-panel {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   grid-template-rows: 0fr;
   opacity: 0;
   transition:
@@ -1314,6 +1315,7 @@
 .n-collapsible-inner {
   overflow: hidden;
   min-height: 0;
+  min-width: 0;
 }
 
 .n-collapsible-body {

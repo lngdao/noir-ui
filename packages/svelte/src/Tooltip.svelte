@@ -1,5 +1,6 @@
 <script lang="ts">
   import { tick, type Snippet } from 'svelte';
+  import { portal } from './portal.js';
 
   let {
     text,
@@ -57,6 +58,7 @@
   {@render children?.()}
   {#if open && text}
     <span
+      use:portal
       bind:this={tipEl}
       class="n-tooltip"
       role="tooltip"
